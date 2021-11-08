@@ -1,1 +1,0 @@
-Thanks to manix84, copyed images from his/her repo. :P
