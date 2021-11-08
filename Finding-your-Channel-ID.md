@@ -13,4 +13,4 @@
 
 ***
 
-_Thanks to manix84, copyed images from his/her repo. :P_
+_Thanks to manix84, copyed images from their repo. :P_
